@@ -19,7 +19,7 @@ services:
   netbox-worker:
     volumes:
     - /volume1/docker/netbox/config:/etc/netbox/config:z,ro
-    - /volume1/docker/netbox/media-filess:/opt/netbox/netbox/media:z,rw
+    - /volume1/docker/netbox/media-files:/opt/netbox/netbox/media:z,rw
     - /volume1/docker/netbox/reports-files:/opt/netbox/netbox/reports:z,rw
     - /volume1/docker/netbox/scripts-files:/opt/netbox/netbox/scripts:z,rw
   netbox-housekeeping:

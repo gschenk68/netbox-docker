@@ -50,7 +50,7 @@ services:
     image: docker.io/postgres:15-alpine
     env_file: env/postgres.env
     volumes:
-    - netbox-postgres-data:/var/lib/postgresql/data
+    - netbox-postgres-data:/var/lib/postgresql/data3
 
   # redis
   redis:
